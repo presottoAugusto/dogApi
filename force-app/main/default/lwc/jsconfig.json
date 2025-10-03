@@ -1,0 +1,34 @@
+{
+    "compilerOptions": {
+        "experimentalDecorators": true,
+        "baseUrl": ".",
+        "paths": {
+            "c/dogViewer": [
+                "dogViewer/dogViewer.js"
+            ],
+            "c/dogSelectForm": [
+                "dogSelectForm/dogSelectForm.js"
+            ],
+            "c/dogCard": [
+                "dogCard/dogCard.js"
+            ],
+            "c/*": [
+                "*"
+            ]
+        }
+    },
+    "include": [
+        "**/*",
+        "../../../../.sfdx/typings/lwc/**/*.d.ts"
+    ],
+    "typeAcquisition": {
+        "include": [
+            "jest"
+        ]
+    },
+    "paths": {
+        "c/*": [
+            "*"
+        ]
+    }
+}

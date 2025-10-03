@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>DogAPI_GetBreedList</fullName>
+        <categories>Dog API suffix</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Dog API Get Breed List</shortDescription>
+        <value>breeds/list/all</value>
+    </labels>
+    <labels>
+        <fullName>DogAPI_ByBreed</fullName>
+        <categories>Dog API suffix</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Dog API Get By Breed. Param: Breed</shortDescription>
+        <value>breed/{0}/images/random</value>
+    </labels>
+    <labels>
+        <fullName>DogAPI_GetSubBreedList</fullName>
+        <categories>Dog API suffix</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Dog API Get Sub Breed List. Param: Breed</shortDescription>
+        <value>breed/{0}/list</value>
+    </labels>
+    <labels>
+        <fullName>DogAPI_BySubBreed</fullName>
+        <categories>Dog API suffix</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Dog API Get By Sub Breed. Params: Breed; Sub Breed</shortDescription>
+        <value>breed/{0}/{1}/images/random</value>
+    </labels>
+</CustomLabels>

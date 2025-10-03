@@ -1,0 +1,21 @@
+<template>
+    <!-- when this figure is clicked, it should save this image along with the breed and be displayed in the favorites tab of <c-dog-viewer /> -->
+    <figure class="dog">
+        <div class={avatarClass}>
+            <template if:true={isLoading}>
+                <c-img-placeholder class="placeholder"></c-img-placeholder>
+            </template>
+            <img src={imgPath} class={imgClass} alt="dog picture" onload={imageLoaded}/>
+        </div>
+        <figcaption class="caption">
+            {breed}
+        </figcaption>
+
+        <template if:true={isFavorite}>    
+            <div class="favorite-action">
+                <lightning-icon icon-name="utility:favorite" alternative-text="Favorite" size="x-small">
+                </lightning-icon>
+            </div>
+        </template>
+    </figure>
+</template>

@@ -1,0 +1,30 @@
+<template>
+    <div class="slds-card slds-var-p-around_large">
+        <c-dog-select-form ondogsfetched={handleDogFetch}></c-dog-select-form>
+        <lightning-tabset>
+            <lightning-tab label="Dogs!">
+                <div class="dogs">
+                    <!-- render these dynamically -->
+                    <template if:true={emptyDogPics}>
+                        <div class="slds-text-heading_medium slds-align_absolute-center">There are no pics to show!</div>
+                    </template>
+                    <template for:each={dogPics} for:item="pic">
+                        <c-dog-card key={pic.url} data-key={pic.url} img-path={pic.url} breed={breed} favorite={pic.isFavorite} onclick={handleSetFavorite}>
+                        </c-dog-card>
+                    </template>
+                </div>
+            </lightning-tab>
+            <lightning-tab label="Favorites">
+                <div class="dogs">
+                    <template if:true={emptyFavs}>
+                        <div class="slds-text-heading_medium slds-align_absolute-center">You don't have any favorite dog.</div>
+                    </template>
+                    <template for:each={favorites} for:item="fav">
+                        <c-dog-card key={fav.Id} data-key={fav.Id} img-path={fav.PhotoURL__c} breed={fav.Breed__c} favorite="true" onclick={handleRemoveFavorite}>
+                        </c-dog-card>
+                    </template>
+                </div>
+            </lightning-tab>
+        </lightning-tabset>
+    </div>
+</template>

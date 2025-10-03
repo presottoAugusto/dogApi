@@ -1,0 +1,41 @@
+<template>
+    <div class="dog-select-form slds-var-m-bottom_medium">
+        <div class="slds-form-element">
+            <label for="select-breed" class="slds-form-element__label slds-assistive-text">Select a Breed</label>
+            <lightning-combobox
+                name="breed"
+                label="Select a Breed"
+                placeholder="Select a Breed"
+                value={selectedBreed}
+                onchange={breedSelected}
+                options={breedOptions}
+            >
+            </lightning-combobox>
+        </div>
+        <template if:true={hasSubBreed}>
+            <div class="slds-form-element">
+                <label for="select-subbreed" class="slds-form-element__label slds-assistive-text">Select a Sub-breed</label>
+                <lightning-combobox
+                    name="subBreeds"
+                    label="Sub-Breeds"
+                    placeholder="Select a Sub-Breed"
+                    value={selectedSubBreed}
+                    onchange={subBreedSelected}
+                    options={subBreedOptions}
+                >
+                </lightning-combobox>
+                
+            </div>
+        </template>
+        <!-- upon submission, your choices should be concatenated to form a GET request to pull images for the respective breed (or sub-breed if available) -->
+        <lightning-button
+            variant="neutral"
+            label="Get Dogs!"
+            onclick={fetchDogs}
+            class="get-dogs-btn"
+            disabled={disableBtn}
+        >
+        </lightning-button>
+        
+    </div>
+</template>

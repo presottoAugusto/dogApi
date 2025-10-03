@@ -1,0 +1,31 @@
+// List All :
+{
+    "message": {
+        "affenpinscher": []
+    },
+    "status": "sucess"
+}
+
+// List Subbreed :
+{
+    "message": [
+        "afghan",
+        "basset",
+        "blood"
+    ], "status": "success"}
+}
+
+// Get Images
+{
+    "message": [
+        "https://images.dog.ceo/breeds/hound-afghan/n02088094_1003.jpg",
+        "https://images.dog.ceo/breeds/hound-afghan/n02088094_1007.jpg",
+        "https://images.dog.ceo/breeds/hound-afghan/n02088094_1023.jpg"
+    ], "status": "success" 
+}
+// Error
+{
+    "status": "error",
+    "message": "Breed not found (master breed does not exist)",
+    "code": 404
+}
